@@ -1,4 +1,4 @@
-# Blockchain-Based Attendance Management System - Backend
+# Blockchain-Based Attendance Management System 
 
 ## Overview
 This is the backend API for the Blockchain-Based Attendance Management System (BAMS). It implements a 3-layer hierarchical blockchain structure: Department → Class → Student → Attendance.
